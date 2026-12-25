@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <!-- Configuration de la page -->
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Iliana Kouadria | Portfolio</title>
+
+    <meta name="description"
+          content="Portfolio d'Iliana Kouadria, étudiante en informatique au CESI Lyon, intéressée par la Data Science et l'intelligence artificielle.">
+
+    <!-- Importation de la police Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Connexion au fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connexion au fichier JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ==============================
+         1. BARRE DE NAVIGATION
+         ============================== -->
+
+    <header>
+
+        <nav aria-label="Navigation principale">
+
+            <!-- Logo -->
+            <a href="#accueil" class="logo">
+                IK<span>.</span>
+            </a>
+
+            <!-- Menu de navigation -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#accueil">Accueil</a>
+                </li>
+
+                <li>
+                    <a href="#about">À propos</a>
+                </li>
+
+                <li>
+                    <a href="#skills">Compétences</a>
+                </li>
+
+                <li>
+                    <a href="#projects">Projets</a>
+                </li>
+
+                <li>
+                    <a href="#parcours">Parcours</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENU PRINCIPAL -->
+
+    <main>
+
+        <!-- ==============================
+             2. SECTION D'ACCUEIL
+             ============================== -->
+
+        <section id="accueil" class="hero">
+
+            <div class="hero-content">
+
+                <!-- Disponibilité -->
+                <span class="availability">
+                    Disponible pour un stage en avril 2027
+                </span>
+
+                <!-- Présentation -->
+                <p class="intro">
+                    Bonjour, je suis
+                </p>
+
+                <h1>
+                    Iliana <span>Kouadria.</span>
+                </h1>
+
+                <!-- Titre qui sera animé en JavaScript -->
+                <h2 id="typing">
+                    Étudiante en informatique
+                </h2>
+
+                <p>
+                    Étudiante au CESI Lyon, je souhaite orienter
+                    mon parcours vers la Data Science et
+                    l'intelligence artificielle, tout en développant
+                    mes compétences en informatique.
+                </p>
+
+                <!-- Boutons principaux -->
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn primary">
+                        Découvrir mes projets
+                    </a>
+
+                    <a href="assets/CV.pdf"
+                       class="btn secondary"
+                       download>
+
+                        Télécharger mon CV
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Photo de profil -->
+            <div class="hero-visual">
+
+                <img src="assets/photo.jpg"
+                     alt="Portrait d'Iliana Kouadria">
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             3. À PROPOS DE MOI
+             ============================== -->
+
+        <section id="about">
+
+            <h2>À propos de moi</h2>
+
+            <p>
+                Actuellement étudiante en deuxième année de cycle
+                préparatoire intégré en informatique au CESI Lyon,
+                je souhaite poursuivre mes études en cycle ingénieur
+                avec une spécialisation en Data Science et
+                Intelligence Artificielle.
+            </p>
+
+            <p>
+                Au cours de ma formation, j'ai découvert différents
+                domaines de l'informatique, notamment la programmation,
+                les bases de données, le développement web et la
+                conception logicielle.
+            </p>
+
+            <p>
+                La découverte du SQL et des bases de données a
+                particulièrement renforcé mon intérêt pour la Data.
+                J'aimerais approfondir mes connaissances et comprendre
+                comment les données peuvent être exploitées pour
+                répondre à des problématiques concrètes.
+            </p>
+
+            <p>
+                En parallèle de mes études, je suis secrétaire du
+                bureau des étudiants de mon école. Cet engagement
+                me permet de développer mon autonomie, mon sens
+                de l'organisation et ma capacité à travailler en équipe.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================
+             4. COMPÉTENCES
+             ============================== -->
+
+        <section id="skills">
+
+            <h2>Mes compétences</h2>
+
+            <div class="skills-grid">
+
+                <!-- Programmation -->
+
+                <article class="skill-card">
+
+                    <h3>Programmation</h3>
+
+                    <ul>
+                        <li>C</li>
+                        <li>C++</li>
+                        <li>Python</li>
+                        <li>Programmation orientée objet</li>
+                        <li>Algorithmique</li>
+                        <li>Structures de données</li>
+                    </ul>
+
+                </article>
+
+                <!-- Data -->
+
+                <article class="skill-card">
+
+                    <h3>Data & Bases de données</h3>
+
+                    <ul>
+                        <li>SQL</li>
+                        <li>Bases de données relationnelles</li>
+                        <li>Modélisation de données</li>
+                        <li>Création de tables</li>
+                        <li>Requêtes SQL</li>
+                    </ul>
+
+                </article>
+
+                <!-- Développement web -->
+
+                <article class="skill-card">
+
+                    <h3>Développement web</h3>
+
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript – en apprentissage</li>
+                        <li>Conception de sites web</li>
+                    </ul>
+
+                </article>
+
+                <!-- Conception logicielle -->
+
+                <article class="skill-card">
+
+                    <h3>Conception logicielle</h3>
+
+                    <ul>
+                        <li>UML</li>
+                        <li>SysML</li>
+                        <li>Diagrammes de classes</li>
+                        <li>Principes SOLID</li>
+                        <li>Tests et débogage</li>
+                    </ul>
+
+                </article>
+
+                <!-- Environnements techniques -->
+
+                <article class="skill-card">
+
+                    <h3>Outils & Environnements</h3>
+
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>Visual Studio Code</li>
+                        <li>Linux</li>
+                        <li>Machines virtuelles</li>
+                        <li>SFML</li>
+                    </ul>
+
+                </article>
+
+                <!-- Développement de jeux vidéo -->
+
+                <article class="skill-card">
+
+                    <h3>Développement de jeux vidéo</h3>
+
+                    <ul>
+                        <li>Unreal Engine 5</li>
+                        <li>Programmation visuelle Blueprints</li>
+                        <li>Création de mécaniques de jeu</li>
+                        <li>Gestion des événements</li>
+                    </ul>
+
+                </article>
+
+                <!-- Compétences humaines -->
+
+                <article class="skill-card">
+
+                    <h3>Compétences transversales</h3>
+
+                    <ul>
+                        <li>Gestion de projet</li>
+                        <li>Travail en équipe</li>
+                        <li>Organisation</li>
+                        <li>Communication</li>
+                        <li>Résolution de problèmes</li>
+                        <li>Autonomie</li>
+                    </ul>
+
+                </article>
+
+                <!-- Langues -->
+
+                <article class="skill-card">
+
+                    <h3>Langues</h3>
+
+                    <ul>
+                        <li>Français – Langue maternelle</li>
+                        <li>Anglais – Niveau B2</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             5. PROJETS INFORMATIQUES
+             ============================== -->
+
+        <section id="projects">
+
+            <h2>Mes projets</h2>
+
+            <div class="projects-grid">
+
+                <!-- Projet 1 -->
+
+                <article class="project-card">
+
+                    <h3>Jeu de la vie</h3>
+
+                    <p>
+                        Projet de programmation orientée objet
+                        consistant à développer une simulation
+                        du Jeu de la vie de Conway en C++, avec
+                        une interface graphique utilisant SFML.
+                    </p>
+
+                    <span>C++</span>
+                    <span>POO</span>
+                    <span>SFML</span>
+                    <span>GitHub</span>
+
+                </article>
+
+                <!-- Projet 2 -->
+
+                <article class="project-card">
+
+                    <h3>Bases de données</h3>
+
+                    <p>
+                        Travaux de conception et d'exploitation de
+                        bases de données relationnelles, comprenant
+                        la modélisation, la création de tables et
+                        l'utilisation de requêtes SQL.
+                    </p>
+
+                    <span>SQL</span>
+                    <span>Data</span>
+                    <span>Modélisation</span>
+
+                </article>
+
+                <!-- Projet 3 -->
+
+                <article class="project-card">
+
+                    <h3>Simulation automobile</h3>
+
+                    <p>
+                        Modélisation numérique d'un circuit automobile
+                        et calcul de la vitesse des véhicules sur
+                        différentes portions du parcours.
+                    </p>
+
+                    <span>Python</span>
+                    <span>Simulation</span>
+                    <span>Mathématiques</span>
+
+                </article>
+
+                <!-- Projet 4 -->
+
+                <article class="project-card">
+
+                    <h3>Développement de jeux vidéo</h3>
+
+                    <p>
+                        Découverte du développement de jeux vidéo
+                        sur Unreal Engine, à travers la création de
+                        mécaniques de jeu et l'utilisation de la
+                        programmation visuelle Blueprints.
+                    </p>
+
+                    <span>Unreal Engine 5</span>
+                    <span>Blueprints</span>
+
+                </article>
+
+                <!-- Projet 5 : ce portfolio -->
+
+                <article class="project-card">
+
+                    <h3>Portfolio personnel</h3>
+
+                    <p>
+                        Conception et développement de mon propre site
+                        web afin de présenter mon parcours, mes compétences
+                        et mes projets. Ce portfolio est également
+                        l'occasion d'approfondir mes connaissances
+                        en développement web.
+                    </p>
+
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>GitHub Pages</span>
+
+                </article>
+
+            </div>
+
+            <!-- Lien vers tous les projets GitHub -->
+
+            <a href="https://github.com/ilianakouadriadev"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn primary">
+
+                Découvrir mon GitHub
+
+            </a>
+
+        </section>
+
+
+        <!-- ==============================
+             6. PARCOURS
+             ============================== -->
+
+        <section id="parcours">
+
+            <h2>Mon parcours</h2>
+
+            <div class="timeline">
+
+                <!-- Formation actuelle -->
+
+                <article class="timeline-item">
+
+                    <span>Septembre 2024 – Aujourd'hui</span>
+
+                    <h3>CESI Lyon</h3>
+
+                    <p>
+                        Cycle préparatoire intégré en informatique.
+                        Actuellement en deuxième année.
+                    </p>
+
+                </article>
+
+                <!-- Engagement associatif -->
+
+                <article class="timeline-item">
+
+                    <span>Engagement associatif</span>
+
+                    <h3>Secrétaire du BDE ELLIS</h3>
+
+                    <p>
+                        Membre du bureau restreint du bureau des étudiants
+                        du CESI Lyon. Participation à la gestion
+                        administrative, à la communication et à
+                        l'organisation des événements étudiants.
+                    </p>
+
+                </article>
+
+                <!-- Projet professionnel -->
+
+                <article class="timeline-item">
+
+                    <span>Avril 2027 – Objectif</span>
+
+                    <h3>Stage en informatique</h3>
+
+                    <p>
+                        Recherche d'un stage de 12 semaines dans
+                        les domaines de la Data, de l'intelligence
+                        artificielle ou du développement informatique.
+                    </p>
+
+                </article>
+
+                <!-- Poursuite d'études -->
+
+                <article class="timeline-item">
+
+                    <span>Octobre 2027 – Objectif</span>
+
+                    <h3>Cycle ingénieur</h3>
+
+                    <p>
+                        Poursuite d'études en alternance, avec un projet
+                        de spécialisation en Data Science et
+                        Intelligence Artificielle.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             7. CONTACT
+             ============================== -->
+
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <p>
+                Je suis actuellement à la recherche d'un stage
+                de 12 semaines à partir du 7 avril 2027.
+            </p>
+
+            <p>
+                Je recherche également une alternance à partir
+                de septembre 2027 dans le cadre de mon cycle ingénieur.
+            </p>
+
+            <p>
+                <strong>Mobilité :</strong> Lyon et Paris.
+            </p>
+
+            <p>
+                N'hésitez pas à me contacter pour échanger
+                autour d'une opportunité professionnelle.
+            </p>
+
+            <!-- Réseaux professionnels -->
+
+            <div class="social-links">
+
+                <a href="https://www.linkedin.com/in/iliana-kouadria-3b2684458/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn
+
+                </a>
+
+                <a href="https://github.com/ilianakouadriadev"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    GitHub
+
+                </a>
+
+                <a href="assets/CV.pdf"
+                   download>
+
+                    Télécharger mon CV
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         8. PIED DE PAGE
+         ============================== -->
+
+    <footer>
+
+        <p>© 2026 Iliana Kouadria</p>
+
+        <p>
+            Portfolio conçu en HTML, CSS et JavaScript.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
