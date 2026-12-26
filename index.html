@@ -1,21 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
 
-    <!-- Configuration de la page -->
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Iliana Kouadria | Portfolio</title>
 
     <meta name="description"
-          content="Portfolio d'Iliana Kouadria, étudiante en informatique au CESI Lyon, intéressée par la Data Science et l'intelligence artificielle.">
+          content="Portfolio d'Iliana Kouadria, étudiante en informatique au CESI Lyon, intéressée par la Data Science, l'intelligence artificielle et le développement informatique.">
 
-    <!-- Importation de la police Poppins -->
+    <!-- Police Poppins -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link rel="preconnect"
@@ -25,10 +22,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
           rel="stylesheet">
 
-    <!-- Connexion au fichier CSS -->
-    <link rel="stylesheet" href="style.css">
+    <!-- CSS et JavaScript -->
 
-    <!-- Connexion au fichier JavaScript -->
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 
 </head>
@@ -43,46 +39,24 @@
 
         <nav aria-label="Navigation principale">
 
-            <!-- Logo -->
             <a href="#accueil" class="logo">
                 IK<span>.</span>
             </a>
 
-            <!-- Menu de navigation -->
             <ul class="nav-links">
 
-                <li>
-                    <a href="#accueil">Accueil</a>
-                </li>
-
-                <li>
-                    <a href="#about">À propos</a>
-                </li>
-
-                <li>
-                    <a href="#skills">Compétences</a>
-                </li>
-
-                <li>
-                    <a href="#projects">Projets</a>
-                </li>
-
-                <li>
-                    <a href="#parcours">Parcours</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#contact">Contact</a></li>
 
             </ul>
 
         </nav>
 
     </header>
-
-
-    <!-- CONTENU PRINCIPAL -->
 
     <main>
 
@@ -94,12 +68,10 @@
 
             <div class="hero-content">
 
-                <!-- Disponibilité -->
                 <span class="availability">
                     Disponible pour un stage en avril 2027
                 </span>
 
-                <!-- Présentation -->
                 <p class="intro">
                     Bonjour, je suis
                 </p>
@@ -108,7 +80,6 @@
                     Iliana <span>Kouadria.</span>
                 </h1>
 
-                <!-- Titre qui sera animé en JavaScript -->
                 <h2 id="typing">
                     Étudiante en informatique
                 </h2>
@@ -117,10 +88,10 @@
                     Étudiante au CESI Lyon, je souhaite orienter
                     mon parcours vers la Data Science et
                     l'intelligence artificielle, tout en développant
-                    mes compétences en informatique.
+                    mes compétences à travers des projets
+                    informatiques concrets.
                 </p>
 
-                <!-- Boutons principaux -->
                 <div class="hero-buttons">
 
                     <a href="#projects" class="btn primary">
@@ -139,7 +110,6 @@
 
             </div>
 
-            <!-- Photo de profil -->
             <div class="hero-visual">
 
                 <img src="assets/photo.jpg"
@@ -182,10 +152,19 @@
             </p>
 
             <p>
-                En parallèle de mes études, je suis secrétaire du
-                bureau des étudiants de mon école. Cet engagement
-                me permet de développer mon autonomie, mon sens
-                de l'organisation et ma capacité à travailler en équipe.
+                En parallèle de ma formation, je développe mes propres
+                projets informatiques. J'ai notamment créé Pinky AI,
+                un assistant conversationnel local, afin de mieux
+                comprendre le fonctionnement des modèles de langage,
+                leur intégration dans une application et la gestion
+                de leur mémoire.
+            </p>
+
+            <p>
+                Je suis également secrétaire du bureau des étudiants
+                de mon école. Cet engagement me permet de développer
+                mon autonomie, mon sens de l'organisation et ma
+                capacité à travailler en équipe.
             </p>
 
         </section>
@@ -218,11 +197,12 @@
 
                 </article>
 
+
                 <!-- Data -->
 
                 <article class="skill-card">
 
-                    <h3>Data & Bases de données</h3>
+                    <h3>Data &amp; Bases de données</h3>
 
                     <ul>
                         <li>SQL</li>
@@ -230,9 +210,29 @@
                         <li>Modélisation de données</li>
                         <li>Création de tables</li>
                         <li>Requêtes SQL</li>
+                        <li>Manipulation de données JSON</li>
                     </ul>
 
                 </article>
+
+
+                <!-- Intelligence artificielle -->
+
+                <article class="skill-card">
+
+                    <h3>Intelligence artificielle</h3>
+
+                    <ul>
+                        <li>Intégration de modèles LLM locaux</li>
+                        <li>Ollama et Qwen</li>
+                        <li>Prompt Engineering</li>
+                        <li>Développement d'assistants IA</li>
+                        <li>Mémoire conversationnelle persistante</li>
+                        <li>Intégration de modèles IA dans une application</li>
+                    </ul>
+
+                </article>
+
 
                 <!-- Développement web -->
 
@@ -241,13 +241,17 @@
                     <h3>Développement web</h3>
 
                     <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
+                        <li>HTML et CSS</li>
                         <li>JavaScript – en apprentissage</li>
-                        <li>Conception de sites web</li>
+                        <li>Flask</li>
+                        <li>Développement frontend et backend</li>
+                        <li>Création d'API HTTP / JSON</li>
+                        <li>Communication client-serveur</li>
+                        <li>Intégration de bibliothèques JavaScript</li>
                     </ul>
 
                 </article>
+
 
                 <!-- Conception logicielle -->
 
@@ -260,29 +264,35 @@
                         <li>SysML</li>
                         <li>Diagrammes de classes</li>
                         <li>Principes SOLID</li>
+                        <li>Architecture modulaire</li>
+                        <li>Refactorisation du code</li>
                         <li>Tests et débogage</li>
                     </ul>
 
                 </article>
 
-                <!-- Environnements techniques -->
+
+                <!-- Outils -->
 
                 <article class="skill-card">
 
-                    <h3>Outils & Environnements</h3>
+                    <h3>Outils &amp; Environnements</h3>
 
                     <ul>
-                        <li>Git</li>
-                        <li>GitHub</li>
+                        <li>Git et GitHub</li>
+                        <li>GitHub Pages</li>
                         <li>Visual Studio Code</li>
                         <li>Linux</li>
+                        <li>Terminal et ligne de commande</li>
+                        <li>Environnements virtuels Python</li>
                         <li>Machines virtuelles</li>
                         <li>SFML</li>
                     </ul>
 
                 </article>
 
-                <!-- Développement de jeux vidéo -->
+
+                <!-- Jeux vidéo -->
 
                 <article class="skill-card">
 
@@ -296,6 +306,7 @@
                     </ul>
 
                 </article>
+
 
                 <!-- Compétences humaines -->
 
@@ -313,6 +324,7 @@
                     </ul>
 
                 </article>
+
 
                 <!-- Langues -->
 
@@ -342,7 +354,53 @@
 
             <div class="projects-grid">
 
-                <!-- Projet 1 -->
+                <!-- Projet 1 : Pinky AI -->
+
+                <article class="project-card">
+
+                    <h3>Pinky AI</h3>
+
+                    <p>
+                        Conception et développement d'un assistant
+                        conversationnel IA local intégrant un modèle
+                        de langage Qwen avec Ollama, une mémoire
+                        persistante au format JSON et une interface
+                        web personnalisée.
+                    </p>
+
+                    <p>
+                        Développement d'une API Flask, communication
+                        frontend/backend et intégration de bibliothèques
+                        permettant l'affichage du Markdown et des
+                        formules mathématiques en LaTeX.
+                    </p>
+
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>JavaScript</span>
+                    <span>Ollama</span>
+                    <span>LLM</span>
+                    <span>JSON</span>
+                    <span>API</span>
+                    <span>SOLID</span>
+
+                    <p>
+
+                        <a href="https://github.com/ilianakouadriadev/ai-agent-project"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn secondary">
+
+                            Voir le projet sur GitHub
+
+                        </a>
+
+                    </p>
+
+                </article>
+
+
+                <!-- Projet 2 : Jeu de la vie -->
 
                 <article class="project-card">
 
@@ -362,7 +420,8 @@
 
                 </article>
 
-                <!-- Projet 2 -->
+
+                <!-- Projet 3 : Bases de données -->
 
                 <article class="project-card">
 
@@ -381,7 +440,8 @@
 
                 </article>
 
-                <!-- Projet 3 -->
+
+                <!-- Projet 4 : Simulation automobile -->
 
                 <article class="project-card">
 
@@ -399,7 +459,8 @@
 
                 </article>
 
-                <!-- Projet 4 -->
+
+                <!-- Projet 5 : Jeux vidéo -->
 
                 <article class="project-card">
 
@@ -417,7 +478,8 @@
 
                 </article>
 
-                <!-- Projet 5 : ce portfolio -->
+
+                <!-- Projet 6 : Portfolio -->
 
                 <article class="project-card">
 
@@ -440,7 +502,6 @@
 
             </div>
 
-            <!-- Lien vers tous les projets GitHub -->
 
             <a href="https://github.com/ilianakouadriadev"
                target="_blank"
@@ -464,8 +525,6 @@
 
             <div class="timeline">
 
-                <!-- Formation actuelle -->
-
                 <article class="timeline-item">
 
                     <span>Septembre 2024 – Aujourd'hui</span>
@@ -479,7 +538,6 @@
 
                 </article>
 
-                <!-- Engagement associatif -->
 
                 <article class="timeline-item">
 
@@ -496,7 +554,6 @@
 
                 </article>
 
-                <!-- Projet professionnel -->
 
                 <article class="timeline-item">
 
@@ -512,7 +569,6 @@
 
                 </article>
 
-                <!-- Poursuite d'études -->
 
                 <article class="timeline-item">
 
@@ -548,7 +604,7 @@
 
             <p>
                 Je recherche également une alternance à partir
-                de septembre 2027 dans le cadre de mon cycle ingénieur.
+                d'octobre 2027 dans le cadre de mon cycle ingénieur.
             </p>
 
             <p>
@@ -559,8 +615,6 @@
                 N'hésitez pas à me contacter pour échanger
                 autour d'une opportunité professionnelle.
             </p>
-
-            <!-- Réseaux professionnels -->
 
             <div class="social-links">
 
@@ -580,8 +634,7 @@
 
                 </a>
 
-                <a href="assets/CV.pdf"
-                   download>
+                <a href="assets/CV.pdf" download>
 
                     Télécharger mon CV
 
